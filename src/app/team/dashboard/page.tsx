@@ -10,7 +10,7 @@ import {
 import AdminShell from "@/components/admin/AdminShell";
 import { requireRole } from "@/lib/permissions";
 import clientPromise from "@/lib/mongodb";
-import "../admin/dashboard/dashboard.css";
+import "../../admin/dashboard/dashboard.css";
 
 export const instant = false;
 
