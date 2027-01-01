@@ -1,24 +1,9 @@
-
-import type { MetadataRoute } from 'next'
-
-export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://www.digitalconsultancies.xyz'
-
+export default function sitemap() {
+  const base = "https://digital-consultancies.vercel.app";
   return [
-    '',
-    '/about',
-    '/contact',
-    '/services/app-development',
-    '/services/ecommerce-management',
-    '/services/digital-marketing',
-    '/services/quick-commerce',
-    '/services/seo-graphics',
-    '/services/tax-support',
-    '/services/video-graphics',
-    '/services/website-development',
-    '/services/bulk-products',
-  ].map((path) => ({
-    url: `${baseUrl}${path}`,
-    lastModified: new Date(),
-  }))
+    { url: base, lastModified: new Date(), changeFrequency: "weekly", priority: 1 },
+    { url: base + "/about", lastModified: new Date(), changeFrequency: "monthly", priority: 0.8 },
+    { url: base + "/services", lastModified: new Date(), changeFrequency: "weekly", priority: 0.9 },
+    { url: base + "/contact", lastModified: new Date(), changeFrequency: "monthly", priority: 0.8 },
+  ];
 }

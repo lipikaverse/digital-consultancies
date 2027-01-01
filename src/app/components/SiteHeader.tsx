@@ -103,7 +103,7 @@ export default function SiteHeader() {
 
         <button
           type="button"
-          className={`dc-menu-toggle ${
+          className={`dc-mobile-toggle ${
             menuOpen ? "dc-menu-active" : ""
           }`}
           onClick={() => {
@@ -218,12 +218,17 @@ export default function SiteHeader() {
             Our Team
           </Link>
 
+          {/* CLIENT REVIEWS */}
+          <Link href="/client-reviews" onClick={closeMenu}>
+            Client Reviews
+          </Link>
+
           <Link
             href="/contact"
             className="dc-header-cta"
             onClick={closeMenu}
           >
-            Let&apos;  Talk <span>↗</span>
+            Let&apos;s Talk <span>↗</span>
           </Link>
         </nav>
       </div>

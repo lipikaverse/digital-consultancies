@@ -1,12 +1,6 @@
-
-import type { MetadataRoute } from 'next'
-
-export default function robots(): MetadataRoute.Robots {
+export default function robots() {
   return {
-    rules: {
-      userAgent: '*',
-      allow: '/',
-    },
-    sitemap: 'https://www.digitalconsultancies.xyz/sitemap.xml',
-  }
+    rules: { userAgent: "*", allow: "/" },
+    sitemap: "https://digital-consultancies.vercel.app/sitemap.xml",
+  };
 }
